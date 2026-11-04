@@ -665,6 +665,15 @@ body .dg-launch, body .dg-overlay { --dg-font: var(--site-font); }
 
 /* ------------------------------------------------------------------ acknowledgments: a dark band (.band) that closes the page */
 .ack-text { max-width: 60rem; margin: 0 auto; font-size: 0.95rem; line-height: 1.7; color: #cbd5e1; text-align: left; }
+/* lab logos: both have dark lettering on a transparent background, so each sits on a white tile */
+.ack-logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.5rem; margin-top: 2rem; }
+.ack-logo {
+    display: flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 14px;
+    background: #fff; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28); transition: transform 0.15s, box-shadow 0.15s;
+}
+.ack-logo:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.36); }
+.ack-logo:focus-visible { outline: 3px solid #4ade80; outline-offset: 3px; }
+.ack-logo img { display: block; height: 72px; width: auto; }
 
 /* ------------------------------------------------------------------ smaller type on tablets and phones */
 @media (max-width: 900px) {
@@ -681,6 +690,9 @@ body .dg-launch, body .dg-overlay { --dg-font: var(--site-font); }
     .res-title { font-size: 1.15rem; }
     .res-points li { font-size: 0.95rem; }
     .ack-text { font-size: 0.9rem; }
+    .ack-logos { gap: 0.75rem; margin-top: 1.5rem; }
+    .ack-logo { padding: 10px 14px; }
+    .ack-logo img { height: 52px; }
     .bib-code { padding: 14px 16px; font-size: 0.78rem; }
 }
 
