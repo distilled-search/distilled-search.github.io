@@ -326,7 +326,6 @@ body .dg-launch, body .dg-overlay { --dg-font: var(--site-font); }
     max-width: 44rem; margin: 1.3rem auto 1.6rem; font-size: clamp(1.02rem, 2.5vw, 1.15rem); font-weight: 600; color: var(--ink);
     line-height: 1.55;
 }
-.corl-catch span { white-space: nowrap; }  /* keep each date, time and place on one line when the text wraps on phones */
 
 /* collapsible abstract: the first paragraph and the question stay visible */
 .abstract-more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.45s ease; }
